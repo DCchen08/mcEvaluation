@@ -1,0 +1,600 @@
+{
+  "team": {
+    "name": "Manchester United",
+    "season": "2025-2026",
+    "as_of": "2025-12-21",
+    "notes": [
+      "Starts/subs/goals are taken from the 2025–26 season 'Squad statistics' table.",
+      "Minutes are taken from Transfermarkt's 2025/26 'Squad statistics' (Total 25/26) view.",
+      "Advanced event stats (assists, interceptions, clearances, saves, key passes, etc.) are left null in this dataset and can be filled later from an event-data provider (Opta/StatsBomb/SofaScore API, etc.)."
+    ],
+    "sources": [
+      {
+        "name": "Wikipedia – 2025–26 Manchester United F.C. season (Squad statistics)",
+        "as_of": "2025-12-21"
+      },
+      {
+        "name": "Transfermarkt – Manchester United 25/26 Squad statistics (minutes played)",
+        "as_of": "accessed in chat"
+      }
+    ]
+  },
+  "schema_version": "1.0.0",
+  "players": [
+    {
+      "player_id": "altay-bay-nd-r",
+      "name": "Altay Bayındır",
+      "shirt_number": 1,
+      "position": "GK",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 6,
+          "starts": 6,
+          "sub_appearances": 0,
+          "minutes": 540,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "diogo-dalot",
+      "name": "Diogo Dalot",
+      "shirt_number": 2,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 16,
+          "starts": 13,
+          "sub_appearances": 3,
+          "minutes": 1120,
+          "goals": 1,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 2,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "noussair-mazraoui",
+      "name": "Noussair Mazraoui",
+      "shirt_number": 3,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 9,
+          "starts": 6,
+          "sub_appearances": 3,
+          "minutes": 443,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "matthijs-de-ligt",
+      "name": "Matthijs de Ligt",
+      "shirt_number": 4,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 14,
+          "starts": 13,
+          "sub_appearances": 1,
+          "minutes": 1215,
+          "goals": 1,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "harry-maguire",
+      "name": "Harry Maguire",
+      "shirt_number": 5,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 9,
+          "starts": 5,
+          "sub_appearances": 4,
+          "minutes": 434,
+          "goals": 2,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "lisandro-mart-nez",
+      "name": "Lisandro Martínez",
+      "shirt_number": 6,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 5,
+          "starts": 0,
+          "sub_appearances": 5,
+          "minutes": 248,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "mason-mount",
+      "name": "Mason Mount",
+      "shirt_number": 7,
+      "position": "MF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 15,
+          "starts": 9,
+          "sub_appearances": 6,
+          "minutes": 769,
+          "goals": 3,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "bruno-fernandes",
+      "name": "Bruno Fernandes",
+      "shirt_number": 8,
+      "position": "MF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 18,
+          "starts": 17,
+          "sub_appearances": 1,
+          "minutes": 1522,
+          "goals": 5,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 2,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "matheus-cunha",
+      "name": "Matheus Cunha",
+      "shirt_number": 10,
+      "position": "FW",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 15,
+          "starts": 13,
+          "sub_appearances": 2,
+          "minutes": 1121,
+          "goals": 3,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "joshua-zirkzee",
+      "name": "Joshua Zirkzee",
+      "shirt_number": 11,
+      "position": "FW",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 11,
+          "starts": 3,
+          "sub_appearances": 8,
+          "minutes": 372,
+          "goals": 1,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "tyrell-malacia",
+      "name": "Tyrell Malacia",
+      "shirt_number": 12,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 0,
+          "starts": 0,
+          "sub_appearances": 0,
+          "minutes": 0,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "patrick-dorgu",
+      "name": "Patrick Dorgu",
+      "shirt_number": 13,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 17,
+          "starts": 9,
+          "sub_appearances": 8,
+          "minutes": 1402,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 3,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "leny-yoro",
+      "name": "Leny Yoro",
+      "shirt_number": 15,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 17,
+          "starts": 11,
+          "sub_appearances": 6,
+          "minutes": 1006,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "amad-diallo",
+      "name": "Amad Diallo",
+      "shirt_number": 16,
+      "position": "FW",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 16,
+          "starts": 15,
+          "sub_appearances": 1,
+          "minutes": 1288,
+          "goals": 2,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "casemiro",
+      "name": "Casemiro",
+      "shirt_number": 18,
+      "position": "MF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 15,
+          "starts": 14,
+          "sub_appearances": 1,
+          "minutes": 997,
+          "goals": 4,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 7,
+          "red_cards": 1
+        }
+      }
+    },
+    {
+      "player_id": "bryan-mbeumo",
+      "name": "Bryan Mbeumo",
+      "shirt_number": 19,
+      "position": "FW",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 17,
+          "starts": 16,
+          "sub_appearances": 1,
+          "minutes": 1451,
+          "goals": 7,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 3,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "luke-shaw",
+      "name": "Luke Shaw",
+      "shirt_number": 23,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 17,
+          "starts": 17,
+          "sub_appearances": 0,
+          "minutes": 1468,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 2,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "andr-onana",
+      "name": "André Onana",
+      "shirt_number": 24,
+      "position": "GK",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 1,
+          "starts": 1,
+          "sub_appearances": 0,
+          "minutes": 90,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "manuel-ugarte",
+      "name": "Manuel Ugarte",
+      "shirt_number": 25,
+      "position": "MF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 12,
+          "starts": 4,
+          "sub_appearances": 8,
+          "minutes": 432,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "ayden-heaven",
+      "name": "Ayden Heaven",
+      "shirt_number": 26,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 7,
+          "starts": 5,
+          "sub_appearances": 2,
+          "minutes": 386,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "benjamin-e-ko",
+      "name": "Benjamin Šeško",
+      "shirt_number": 30,
+      "position": "FW",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 14,
+          "starts": 8,
+          "sub_appearances": 6,
+          "minutes": 802,
+          "goals": 2,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "senne-lammens",
+      "name": "Senne Lammens",
+      "shirt_number": 31,
+      "position": "GK",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 11,
+          "starts": 11,
+          "sub_appearances": 0,
+          "minutes": 990,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 0,
+          "red_cards": 0
+        }
+      }
+    },
+    {
+      "player_id": "tyler-fredricson",
+      "name": "Tyler Fredricson",
+      "shirt_number": 33,
+      "position": "DF",
+      "loaned_out": false,
+      "stats": {
+        "all_competitions": {
+          "appearances": 1,
+          "starts": 1,
+          "sub_appearances": 0,
+          "minutes": 45,
+          "goals": 0,
+          "assists": null,
+          "interceptions": null,
+          "clearances": null,
+          "saves": null,
+          "key_passes": null
+        },
+        "discipline": {
+          "yellow_cards": 1,
+          "red_cards": 0
+        }
+      }
+    }
+  ]
+}

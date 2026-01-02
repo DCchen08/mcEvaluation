@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>曼联阵容评价系统</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <canvas id="three-canvas" class="three-canvas" aria-hidden="true"></canvas>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="logo">
+        <span class="logo-mark">⚽</span>
+        <div>
+          <p class="logo-caption">FIFA 风格</p>
+          <strong>曼联阵容大师</strong>
+        </div>
+      </div>
+      <div class="lineup-actions">
+        <button class="lineup-btn active" data-formation="4-3-3">4-3-3</button>
+        <button class="lineup-btn" data-formation="4-2-3-1">4-2-3-1</button>
+        <button class="lineup-btn" data-formation="3-5-2">3-5-2</button>
+        <button class="lineup-btn" data-formation="3-4-2-1">3-4-2-1</button>
+      </div>
+      <div class="header-actions">
+        <button class="primary ghost" id="clear-lineup">清空阵容</button>
+        <button class="primary ghost">保存阵容</button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="field-panel">
+        <div class="field-hud">
+          <div>
+            <p class="hud-label">当前阵型</p>
+            <strong id="current-formation">4-3-3</strong>
+          </div>
+          <div>
+            <p class="hud-label">球员状态</p>
+            <span class="status-pill">空闲</span>
+          </div>
+        </div>
+        <div class="field-backdrop">
+          <div class="field-grid" id="formation-grid"></div>
+        </div>
+
+        <div class="custom-lineup-extras">
+          <div class="custom-subs-section">
+            <div class="section-header">
+              <p class="section-label">替补席</p>
+              <button class="ghost-btn" id="clear-subs">清空替补</button>
+            </div>
+            <div class="custom-subs-list" id="custom-subs-grid"></div>
+          </div>
+          <div class="custom-coach-section">
+            <p class="section-label">主教练</p>
+            <div class="coach-card coach-dropzone" id="custom-coach-card">
+              <span class="coach-placeholder">拖放教练到此处</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="matches-panel">
+          <div class="matches-header">
+            <div>
+              <p class="hud-label">赛程与比分</p>
+              <strong>曼联本赛季</strong>
+            </div>
+            <span class="status-pill">可评分</span>
+          </div>
+          <div class="matches-list" id="match-list"></div>
+        </div>
+      </section>
+
+      <aside class="roster-panel">
+        <h2>曼联球员库</h2>
+        <div class="roster-tabs" role="tablist" aria-label="球员库分页">
+          <button class="roster-tab active" type="button" role="tab" aria-selected="true" data-roster-tab="attacker">前锋</button>
+          <button class="roster-tab" type="button" role="tab" aria-selected="false" data-roster-tab="midfielder">中场</button>
+          <button class="roster-tab" type="button" role="tab" aria-selected="false" data-roster-tab="defender">后卫</button>
+          <button class="roster-tab" type="button" role="tab" aria-selected="false" data-roster-tab="goalkeeper">门将</button>
+          <button class="roster-tab" type="button" role="tab" aria-selected="false" data-roster-tab="coach">教练</button>
+        </div>
+
+        <div class="roster-pages">
+          <div class="roster-page active" role="tabpanel" data-roster-page="attacker">
+            <div class="roster-stack" id="attackers"></div>
+          </div>
+          <div class="roster-page" role="tabpanel" data-roster-page="midfielder">
+            <div class="roster-stack" id="midfielders"></div>
+          </div>
+          <div class="roster-page" role="tabpanel" data-roster-page="defender">
+            <div class="roster-stack" id="defenders"></div>
+          </div>
+          <div class="roster-page" role="tabpanel" data-roster-page="goalkeeper">
+            <div class="roster-stack" id="goalkeepers"></div>
+          </div>
+          <div class="roster-page" role="tabpanel" data-roster-page="coach">
+            <div class="roster-stack" id="coaches"></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="modal-overlay" id="rating-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="close-modal" aria-label="关闭评分">×</button>
+      <p class="hud-label">评分球员</p>
+      <h3 id="modal-player-name">球员姓名</h3>
+      <p id="modal-player-position">位置</p>
+      <label for="player-rating">整体评分</label>
+      <input type="range" id="player-rating" min="1" max="10" step="0.5" value="6" />
+      <div class="rating-display">
+        <span id="rating-value">6/10</span>
+        <span>点击保存后自动记住</span>
+      </div>
+      <label for="player-note">评论区（对球员的评价）</label>
+      <textarea id="player-note" rows="5" placeholder="写下你的评价，例如：跑动积极、传球精准、对抗需要加强…"></textarea>
+      <button class="primary" id="save-rating">保存评价</button>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="match-modal">
+    <div class="modal-card match-modal-card">
+      <button class="modal-close" id="close-match-modal" aria-label="关闭比赛评分">×</button>
+      <p class="hud-label">评分比赛</p>
+      <h3 id="match-modal-title">比赛</h3>
+      <p id="match-modal-meta">赛事 · 日期</p>
+
+      <div class="match-lineup-section" id="match-lineup-section">
+        <p class="section-label">首发阵容 <span id="match-formation-label"></span> <span class="readonly-badge">只读</span></p>
+        <div class="field-backdrop match-field-large">
+          <div class="field-grid" id="match-formation-grid"></div>
+        </div>
+
+        <div class="match-substitutes">
+          <p class="section-label">替补席</p>
+          <div class="match-subs-list" id="match-subs-grid"></div>
+        </div>
+
+        <div class="match-coach">
+          <p class="section-label">主教练</p>
+          <div class="coach-card" id="match-coach-card"></div>
+        </div>
+      </div>
+
+      <div class="match-overall-rating">
+        <label for="match-rating">比赛整体评分</label>
+        <input type="range" id="match-rating" min="1" max="10" step="0.5" value="6" />
+        <div class="rating-display">
+          <span id="match-rating-value">6/10</span>
+          <span>点击保存后自动记住</span>
+        </div>
+        <label for="match-note">评论区（对比赛的评价）</label>
+        <textarea id="match-note" rows="3" placeholder="写下你的评价，例如：战术执行很好/换人不理想/关键点在…"></textarea>
+      </div>
+      <button class="primary" id="save-match-rating">保存评价</button>
+    </div>
+  </div>
+
+  <div class="sub-modal-overlay" id="match-player-rating-modal">
+    <div class="sub-modal-card">
+      <button class="modal-close" id="close-match-player-rating" aria-label="关闭球员评分">×</button>
+      <p class="hud-label">评分球员</p>
+      <h4 id="match-player-name">球员姓名</h4>
+      <p id="match-player-position">位置</p>
+      <input type="range" id="match-player-rating-input" min="1" max="10" step="0.5" value="6" />
+      <div class="rating-display">
+        <span id="match-player-rating-value">6/10</span>
+      </div>
+      <label for="match-player-note">本场表现评价</label>
+      <textarea id="match-player-note" rows="3" placeholder="对该球员本场比赛表现的评价..."></textarea>
+      <button class="primary" id="save-match-player-rating">保存评分</button>
+    </div>
+  </div>
+
+  <div class="sub-modal-overlay" id="match-coach-rating-modal">
+    <div class="sub-modal-card">
+      <button class="modal-close" id="close-match-coach-rating" aria-label="关闭教练评分">×</button>
+      <p class="hud-label">评分教练</p>
+      <h4 id="match-coach-name">教练姓名</h4>
+      <input type="range" id="match-coach-rating-input" min="1" max="10" step="0.5" value="6" />
+      <div class="rating-display">
+        <span id="match-coach-rating-value">6/10</span>
+      </div>
+      <label for="match-coach-note">本场执教评价</label>
+      <textarea id="match-coach-note" rows="3" placeholder="对教练本场比赛执教的评价，例如：战术布置、换人时机..."></textarea>
+      <button class="primary" id="save-match-coach-rating">保存评分</button>
+    </div>
+  </div>
+
+  <script src="app.js" type="module"></script>
+</body>
+
+</html>
+

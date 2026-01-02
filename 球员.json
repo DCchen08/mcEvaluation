@@ -1,0 +1,562 @@
+{
+    "club": "Manchester United",
+    "season": "2025-26",
+    "asOf": "2025-12-25",
+    "note": "This list excludes players currently out on loan.",
+    "players": [
+      {
+        "id": "altay-bayindir",
+        "name": "Altay Bayindir",
+        "shirtNumber": 1,
+        "positionGroup": "GK",
+        "primaryPosition": "Goalkeeper",
+        "preferredSlots": ["GK"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "tom-heaton",
+        "name": "Tom Heaton",
+        "shirtNumber": 22,
+        "positionGroup": "GK",
+        "primaryPosition": "Goalkeeper",
+        "preferredSlots": ["GK"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "senne-lammens",
+        "name": "Senne Lammens",
+        "shirtNumber": 31,
+        "positionGroup": "GK",
+        "primaryPosition": "Goalkeeper",
+        "preferredSlots": ["GK"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+  
+      {
+        "id": "diogo-dalot",
+        "name": "Diogo Dalot",
+        "shirtNumber": 2,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["RB", "RWB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "noussair-mazraoui",
+        "name": "Noussair Mazraoui",
+        "shirtNumber": 3,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["RB", "RWB", "LB", "LWB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "matthijs-de-ligt",
+        "name": "Matthijs de Ligt",
+        "shirtNumber": 4,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["RCB", "CB", "LCB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "harry-maguire",
+        "name": "Harry Maguire",
+        "shirtNumber": 5,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["RCB", "CB", "LCB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "lisandro-martinez",
+        "name": "Lisandro Martinez",
+        "shirtNumber": 6,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["LCB", "CB", "LB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "tyrell-malacia",
+        "name": "Tyrell Malacia",
+        "shirtNumber": 12,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["LB", "LWB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "patrick-dorgu",
+        "name": "Patrick Dorgu",
+        "shirtNumber": 13,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["LB", "LWB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "leny-yoro",
+        "name": "Leny Yoro",
+        "shirtNumber": 15,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["RCB", "CB", "LCB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "luke-shaw",
+        "name": "Luke Shaw",
+        "shirtNumber": 23,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["LB", "LWB", "LCB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "ayden-heaven",
+        "name": "Ayden Heaven",
+        "shirtNumber": 26,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["LCB", "CB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "tyler-fredricson",
+        "name": "Tyler Fredricson",
+        "shirtNumber": 33,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["RCB", "CB", "LCB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "diego-leon",
+        "name": "Diego Leon",
+        "shirtNumber": 35,
+        "positionGroup": "DF",
+        "primaryPosition": "Defender",
+        "preferredSlots": ["LB", "LWB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+  
+      {
+        "id": "mason-mount",
+        "name": "Mason Mount",
+        "shirtNumber": 7,
+        "positionGroup": "MF",
+        "primaryPosition": "Midfielder",
+        "preferredSlots": ["CAM", "CM", "LAM", "RAM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "bruno-fernandes",
+        "name": "Bruno Fernandes",
+        "shirtNumber": 8,
+        "positionGroup": "MF",
+        "primaryPosition": "Midfielder",
+        "preferredSlots": ["CAM", "CM", "LAM", "RAM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "casemiro",
+        "name": "Casemiro",
+        "shirtNumber": 18,
+        "positionGroup": "MF",
+        "primaryPosition": "Midfielder",
+        "preferredSlots": ["CDM", "CM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "manuel-ugarte",
+        "name": "Manuel Ugarte",
+        "shirtNumber": 25,
+        "positionGroup": "MF",
+        "primaryPosition": "Midfielder",
+        "preferredSlots": ["CDM", "CM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "kobbie-mainoo",
+        "name": "Kobbie Mainoo",
+        "shirtNumber": 37,
+        "positionGroup": "MF",
+        "primaryPosition": "Midfielder",
+        "preferredSlots": ["CM", "CDM", "CAM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "jack-fletcher",
+        "name": "Jack Fletcher",
+        "shirtNumber": 38,
+        "positionGroup": "MF",
+        "primaryPosition": "Midfielder",
+        "preferredSlots": ["CAM", "CM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+  
+      {
+        "id": "matheus-cunha",
+        "name": "Matheus Cunha",
+        "shirtNumber": 10,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["CF", "ST", "SS"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "joshua-zirkzee",
+        "name": "Joshua Zirkzee",
+        "shirtNumber": 11,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["ST", "CF"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "amad",
+        "name": "Amad",
+        "shirtNumber": 16,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["RW", "RM", "RAM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "bryan-mbeumo",
+        "name": "Bryan Mbeumo",
+        "shirtNumber": 19,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["RW", "RM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "benjamin-sesko",
+        "name": "Benjamin Sesko",
+        "shirtNumber": 30,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["ST", "CF"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "chido-obi",
+        "name": "Chido Obi",
+        "shirtNumber": 32,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["ST"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "shea-lacey",
+        "name": "Shea Lacey",
+        "shirtNumber": 61,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["RW", "LW", "CAM"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      },
+      {
+        "id": "bendito-mantato",
+        "name": "Bendito Mantato",
+        "shirtNumber": 70,
+        "positionGroup": "FW",
+        "primaryPosition": "Forward",
+        "preferredSlots": ["RW", "RM", "RWB"],
+        "appearances": { "starts": 0, "subs": 0, "minutes": 0 },
+        "seasonStats": {
+          "goals": 0,
+          "assists": 0,
+          "keyPasses": 0,
+          "tackles": 0,
+          "interceptions": 0,
+          "clearances": 0,
+          "saves": 0,
+          "cleanSheets": 0
+        }
+      }
+    ]
+  }

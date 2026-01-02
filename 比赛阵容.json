@@ -1,0 +1,73 @@
+{
+  "coaches": [
+    {
+      "id": "ruben-amorim",
+      "name": "Ruben Amorim",
+      "nationality": "Portugal"
+    },
+    {
+      "id": "assistant-coach",
+      "name": "Carlos Fernandes",
+      "nationality": "Portugal"
+    },
+    {
+      "id": "gk-coach",
+      "name": "Jorge Vital",
+      "nationality": "Portugal"
+    }
+  ],
+  "matchLineups": {
+    "mu-2025-08-16-ars": {
+      "formation": "4-3-3",
+      "starters": {
+        "GK": "altay-bayindir",
+        "LB": "patrick-dorgu",
+        "CB1": "matthijs-de-ligt",
+        "CB2": "lisandro-martinez",
+        "RB": "diogo-dalot",
+        "CDM": "manuel-ugarte",
+        "CM": "kobbie-mainoo",
+        "CAM": "bruno-fernandes",
+        "LW": "amad",
+        "ST": "joshua-zirkzee",
+        "RW": "bryan-mbeumo"
+      },
+      "substitutes": [
+        "tom-heaton",
+        "harry-maguire",
+        "luke-shaw",
+        "casemiro",
+        "mason-mount",
+        "matheus-cunha",
+        "benjamin-sesko"
+      ],
+      "coachId": "ruben-amorim"
+    },
+    "mu-2025-09-02-che": {
+      "formation": "4-2-3-1",
+      "starters": {
+        "GK": "altay-bayindir",
+        "LB": "luke-shaw",
+        "CB1": "lisandro-martinez",
+        "CB2": "matthijs-de-ligt",
+        "RB": "noussair-mazraoui",
+        "CDM1": "manuel-ugarte",
+        "CDM2": "kobbie-mainoo",
+        "LW": "amad",
+        "CAM": "bruno-fernandes",
+        "RW": "bryan-mbeumo",
+        "ST": "benjamin-sesko"
+      },
+      "substitutes": [
+        "tom-heaton",
+        "harry-maguire",
+        "diogo-dalot",
+        "casemiro",
+        "mason-mount",
+        "joshua-zirkzee",
+        "matheus-cunha"
+      ],
+      "coachId": "ruben-amorim"
+    }
+  }
+}
